@@ -1,0 +1,6 @@
+{
+  "name": "Country-Rap Vocal Lab",
+  "description": "Create custom country-rap voice profiles, clone artist vocal models, and generate custom rap tracks with dynamic instrumentals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
